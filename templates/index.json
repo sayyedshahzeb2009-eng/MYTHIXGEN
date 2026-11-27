@@ -1,0 +1,1 @@
+{"sections":{"announcement":{"type":"announcement-bar"},"hero":{"type":"hero"},"featured":{"type":"product-grid"},"collection":{"type":"featured-collection"},"newsletter":{"type":"newsletter"}},"order":["announcement","hero","featured","collection","newsletter"]}
