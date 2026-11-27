@@ -1,0 +1,52 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "MYTHIXGEN",
+    "theme_version": "1.0.0",
+    "theme_author": "MYTHIXGEN",
+    "theme_documentation_url": "",
+    "theme_support_url": ""
+  },
+  {
+    "name": "Brand",
+    "settings": [
+      {
+        "type": "color",
+        "id": "accent",
+        "label": "Accent",
+        "default": "#60A5FA"
+      },
+      {
+        "type": "color",
+        "id": "ink",
+        "label": "Text",
+        "default": "#1E293B"
+      },
+      {
+        "type": "text",
+        "id": "whatsapp",
+        "label": "WhatsApp number (international, digits only)"
+      },
+      {
+        "type": "text",
+        "id": "shipping_threshold",
+        "label": "Free shipping threshold (INR)",
+        "default": ""
+      }
+    ]
+  },
+  {
+    "name": "Layout",
+    "settings": [
+      {
+        "type": "range",
+        "id": "page_width",
+        "label": "Page width",
+        "min": 1000,
+        "max": 1600,
+        "step": 50,
+        "default": 1280
+      }
+    ]
+  }
+]
